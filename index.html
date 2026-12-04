@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eeeae4">
+<meta name="description" content="Discover Aakruti Kurnool — a curated destination for elegant Indian fashion and everyday style.">
+<title>AAKRUTI — The Art of Dressing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eeeae4;--cream:#f8f5ef;--ink:#242622;--muted:#77766f;--green:#25443e;--gold:#b59b72;--line:rgba(37,68,62,.27);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.shell{width:min(1440px,calc(100% - 56px));margin:auto}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:22px;letter-spacing:.12em}.brand-mark{font-size:25px;color:var(--green)}nav{display:flex;align-items:center;gap:34px;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#55564f}nav a{transition:color .2s}nav a:hover{color:var(--gold)}.pill{border:0;border-radius:99px;padding:13px 24px;background:var(--green);color:white;font-size:10px;letter-spacing:.12em;text-transform:uppercase;display:inline-flex;align-items:center;justify-content:center;gap:9px;cursor:pointer;transition:transform .25s,background .25s}.pill:hover{transform:translateY(-2px);background:#18352f}.pill.light{background:transparent;color:var(--green);border:1px solid var(--line)}.menu{display:none;background:none;border:0;color:var(--green);font-size:25px}
+.hero-frame{min-height:610px;border:1px solid rgba(37,68,62,.42);border-radius:42px;position:relative;overflow:hidden;display:grid;grid-template-columns:.92fr 1.08fr;align-items:center;padding:60px 5.3%;isolation:isolate}.hero-copy{position:relative;z-index:3;max-width:420px;padding:30px 0}.eyebrow{font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--green);font-weight:600;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";height:1px;width:30px;background:var(--gold)}h1,h2,h3,p{margin-top:0}h1{font:400 clamp(42px,5.4vw,76px)/1.07 var(--serif);letter-spacing:-.045em;margin:25px 0 20px;max-width:490px}h1 em{font-weight:400;color:var(--green)}.hero-copy p{font-size:12px;line-height:1.9;color:var(--muted);max-width:310px;margin-bottom:30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-art{height:500px;position:relative;display:flex;align-items:center;justify-content:center}.art-panel{position:absolute;right:1%;top:0;width:57%;height:94%;background:var(--green);border-radius:0 0 125px 20px;z-index:0}.art-panel span{position:absolute;right:24px;top:48px;writing-mode:vertical-rl;color:rgba(255,255,255,.75);font:400 30px var(--serif);letter-spacing:.12em}.hero-photo{position:relative;z-index:1;width:62%;height:92%;object-fit:cover;border-radius:48% 48% 44% 44% / 27% 27% 24% 24%;border:1px solid rgba(255,255,255,.7);padding:7px;background:var(--paper);transform:translateX(-8%)}.hero-note{position:absolute;bottom:10px;left:2%;font:italic 13px var(--serif);color:var(--green);z-index:2}.scroll-note{position:absolute;right:5%;bottom:26px;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);writing-mode:vertical-rl}
+.highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:34px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.highlight{display:flex;align-items:center;gap:14px}.highlight-mark{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--green);font:18px var(--serif);flex:none}.highlight strong{display:block;font:400 17px var(--serif);margin-bottom:4px}.highlight span:last-child{font-size:10px;color:var(--muted);line-height:1.5}.section{padding:118px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:42px}.section-head h2{font:400 clamp(34px,4vw,54px)/1.1 var(--serif);letter-spacing:-.035em;margin:15px 0 0}.section-head p{max-width:300px;color:var(--muted);font-size:11px;line-height:1.8;margin:0}.collections{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.collection{position:relative;min-height:360px;overflow:hidden;background:#d7d0c6}.collection img{width:100%;height:100%;min-height:360px;object-fit:cover;display:block;transition:transform .7s}.collection:hover img{transform:scale(1.055)}.collection:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.55))}.collection-label{position:absolute;z-index:1;left:22px;right:20px;bottom:22px;color:white;display:flex;justify-content:space-between;align-items:end}.collection-label span{font-size:9px;letter-spacing:.15em;text-transform:uppercase;opacity:.8}.collection-label h3{font:400 25px var(--serif);margin:7px 0 0}.round-arrow{width:35px;height:35px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:grid;place-items:center;font-size:16px}
+.story{background:var(--green);color:#f4f0e9;padding:90px 0}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.story-image{height:510px;width:100%;object-fit:cover;border-radius:48% 48% 4px 4px}.story-copy h2{font:400 clamp(38px,4.7vw,62px)/1.12 var(--serif);margin:20px 0}.story-copy p{font-size:12px;line-height:2;color:rgba(255,255,255,.7);max-width:440px}.story .eyebrow{color:#d8c5a4}.story .eyebrow:before{background:#d8c5a4}.story .pill{background:#eeeae4;color:var(--green);margin-top:15px}
+.gallery-grid{display:grid;grid-template-columns:1.1fr .8fr 1fr;grid-template-rows:230px 230px;gap:14px}.gallery-grid img{width:100%;height:100%;object-fit:cover}.gallery-grid img:first-child{grid-row:span 2}.gallery-grid img:last-child{grid-column:2 / 4}
+.instagram{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:65px 0;display:flex;align-items:center;justify-content:space-between;gap:25px}.instagram h2{font:400 36px var(--serif);margin:10px 0}.instagram p{font-size:11px;color:var(--muted);margin:0}
+.visit{padding:100px 0}.visit-card{background:#e3ded6;border-radius:28px;padding:55px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.visit h2{font:400 48px/1.1 var(--serif);margin:15px 0}.visit p{font-size:12px;line-height:1.9;color:var(--muted)}.address{font-size:12px;line-height:1.9;margin:25px 0;color:#4e514a}.mapbox{height:300px;border:1px solid var(--line);border-radius:18px;overflow:hidden}.mapbox iframe{width:100%;height:100%;border:0;filter:grayscale(1)}
+footer{background:#202d29;color:#f2eee7;padding:55px 0 25px}.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:start;padding-bottom:48px}.footer-brand{font:400 32px var(--serif);letter-spacing:.1em}.footer-top p{font-size:11px;line-height:1.9;color:rgba(255,255,255,.6);max-width:260px;margin-top:12px}.footer-links{display:flex;gap:28px;flex-wrap:wrap;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75)}.copyright{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.48)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:850px){.highlights{grid-template-columns:1fr;gap:18px;padding:27px 4%}.shell{width:min(100% - 34px,680px)}.topbar{height:70px}.menu{display:block}nav{display:none;position:absolute;top:65px;left:17px;right:17px;z-index:10;background:var(--cream);padding:22px;border:1px solid var(--line);border-radius:16px;flex-direction:column;align-items:flex-start;gap:20px}nav.open{display:flex}.topbar>.pill{display:none}.hero-frame{grid-template-columns:1fr;padding:38px 7% 24px;min-height:0;border-radius:28px}.hero-copy{padding:20px 0 0}.hero-art{height:430px;margin-top:10px}.hero-photo{width:58%;height:90%}.art-panel{right:8%;width:56%;height:91%}.section{padding:80px 0}.collections{grid-template-columns:repeat(2,1fr)}.collection,.collection img{min-height:300px}.story-grid{grid-template-columns:1fr;gap:35px}.story-image{height:420px;max-width:500px}.gallery-grid{grid-template-rows:170px 170px}.visit-card{grid-template-columns:1fr;padding:32px}.footer-top{flex-direction:column}.section-head{align-items:start;flex-direction:column}.instagram{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.brand{font-size:19px}.hero-frame{padding:25px 6% 20px}.hero-art{height:340px}.art-panel span{font-size:22px;right:13px}.hero-photo{width:65%}h1{font-size:48px}.collections{gap:9px}.collection,.collection img{min-height:245px}.collection-label{left:13px;bottom:14px}.collection-label h3{font-size:20px}.round-arrow{width:29px;height:29px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:150px 150px 150px}.gallery-grid img:first-child{grid-row:span 2}.gallery-grid img:last-child{grid-column:1 / 3}.visit h2{font-size:39px}.mapbox{height:240px}.copyright{flex-direction:column;gap:10px}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">✿</span> AAKRUTI</a>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#collections">Collections</a><a href="#story">Our Story</a><a href="#gallery">Gallery</a><a href="#visit">Visit Us</a>
+    </nav>
+    <a class="pill" href="https://www.instagram.com/aakrutikurnool/reels/?hl=en" target="_blank" rel="noreferrer">Contact Us ↗</a>
+    <button class="menu" id="menu" aria-label="Open navigation" aria-controls="nav" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero-frame" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow">A curated fashion destination</div>
+        <h1>Find your<br><em>own kind</em><br>of elegance.</h1>
+        <p>Thoughtful styles, beautiful details and fashion that feels like you. Step into the world of Aakruti.</p>
+        <div class="hero-actions">
+          <a class="pill" href="#collections">Explore collections <span>↗</span></a>
+          <a class="pill light" href="https://www.instagram.com/aakrutikurnool/reels/?hl=en" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="art-panel"><span>THE ART OF FASHION</span></div>
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1000&q=85" alt="Indian fashion editorial portrait">
+        <div class="hero-note">A little detail. A lasting impression.</div>
+      </div>
+      <div class="scroll-note">Scroll to discover ↓</div>
+    </section>
+
+    <section class="highlights shell" aria-label="The Aakruti experience"><div class="highlight"><span class="highlight-mark" aria-hidden="true">✿</span><div><strong>Thoughtfully curated</strong><span>Pieces chosen for colour, craft and character.</span></div></div><div class="highlight"><span class="highlight-mark" aria-hidden="true">✧</span><div><strong>Style for every moment</strong><span>From everyday favourites to celebrations.</span></div></div><div class="highlight"><span class="highlight-mark" aria-hidden="true">⌂</span><div><strong>Here in Kurnool</strong><span>A welcoming space to find your next look.</span></div></div></section>
+
+    <section class="section" id="collections">
+      <div class="section-head reveal">
+        <div><div class="eyebrow">The Aakruti edit</div><h2>Discover your<br>next favourite.</h2></div>
+        <p>Explore a world of colour, texture and thoughtful style. Visit us in-store to discover the latest pieces.</p>
+      </div>
+      <div class="collections">
+        <a class="collection reveal" href="https://www.instagram.com/aakrutikurnool/reels/?hl=en" target="_blank" rel="noreferrer"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=85" alt="Traditional Indian fashion"><div class="collection-label"><div><span>01 / timeless</span><h3>Ethnic Wear</h3></div><span class="round-arrow">↗</span></div></a>
+        <a class="collection reveal" href="https://www.instagram.com/aakrutikurnool/reels/?hl=en" target="_blank" rel="noreferrer"><img src="https://images.unsplash.com/photo-1583391733956-6c78276477e3?auto=format&fit=crop&w=700&q=85" alt="Contemporary Indian outfit"><div class="collection-label"><div><span>02 / everyday</span><h3>Everyday Style</h3></div><span class="round-arrow">↗</span></div></a>
+        <a class="collection reveal" href="https://www.instagram.com/aakrutikurnool/reels/?hl=en" target="_blank" rel="noreferrer"><img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=700&q=85" alt="Festive fashion styling"><div class="collection-label"><div><span>03 / celebration</span><h3>Festive Edit</h3></div><span class="round-arrow">↗</span></div></a>
+        <a class="collection reveal" href="https://www.instagram.com/aakrutikurnool/reels/?hl=en" target="_blank" rel="noreferrer"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=85" alt="Modern women's fashion"><div class="collection-label"><div><span>04 / modern</span><h3>Modern Looks</h3></div><span class="round-arrow">↗</span></div></a>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="shell story-grid">
+        <img class="story-image reveal" src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=1000&q=85" alt="Indian fashion detail">
+        <div class="story-copy reveal"><div class="eyebrow">A note from Aakruti</div><h2>Style is personal.<br>Make it yours.</h2><p>At Aakruti, we believe what you wear should feel as special as the moments you wear it for. Discover pieces that bring together thoughtful details, expressive style and a sense of effortless elegance.</p><p>Come by, explore at your own pace and find something that feels unmistakably you.</p><a class="pill" href="https://www.instagram.com/aakrutikurnool/reels/?hl=en" target="_blank" rel="noreferrer">Discover Aakruti ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-head reveal"><div><div class="eyebrow">A little inspiration</div><h2>Style, in every detail.</h2></div><a class="pill light" href="https://www.instagram.com/aakrutikurnool/reels/?hl=en" target="_blank" rel="noreferrer">Follow on Instagram ↗</a></div>
+      <div class="gallery-grid reveal">
+        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85" alt="Indian fashion inspiration">
+        <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e3?auto=format&fit=crop&w=700&q=85" alt="Fashion look">
+        <img src="https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=700&q=85" alt="Festive look">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85" alt="Contemporary style">
+      </div>
+    </section>
+
+    <section class="instagram">
+      <div><div class="eyebrow">Follow our journey</div><h2>@aakrutikurnool</h2><p>New looks, fresh inspiration and a closer look at Aakruti.</p></div>
+      <a class="pill" href="https://www.instagram.com/aakrutikurnool/reels/?hl=en" target="_blank" rel="noreferrer">Explore Instagram ↗</a>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="visit-card reveal">
+        <div><div class="eyebrow">Come say hello</div><h2>Your next favourite<br>look awaits.</h2><p>Visit Aakruti in Kurnool and explore the collection in person.</p><div class="address"><strong>AAKRUTI KURNOOL</strong><br>40-425, Eshwar Nagar,<br>Kurnool, Andhra Pradesh 518001</div><div class="hero-actions"><a class="pill" href="https://www.google.com/maps?q=Aakruti+Kurnool,+40-425,+eshwar+nagar,+Kurnool,+Andhra+Pradesh+518001" target="_blank" rel="noreferrer">Get directions ↗</a><a class="pill light" href="https://www.instagram.com/aakrutikurnool/reels/?hl=en" target="_blank" rel="noreferrer">Message us</a></div></div>
+        <div class="mapbox"><iframe title="Aakruti Kurnool map" loading="lazy" src="https://maps.google.com/maps?q=Aakruti%20Kurnool%2040-425%20Eshwar%20Nagar&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe></div>
+      </div>
+    </section>
+  </main>
+</div>
+<footer><div class="shell"><div class="footer-top"><div><div class="footer-brand">AAKRUTI</div><p>Thoughtful style. Beautiful details. A fashion destination in Kurnool.</p></div><div class="footer-links"><a href="#home">Home</a><a href="#collections">Collections</a><a href="#story">Our Story</a><a href="#gallery">Gallery</a><a href="#visit">Visit Us</a><a href="https://www.instagram.com/aakrutikurnool/reels/?hl=en" target="_blank" rel="noreferrer">Instagram ↗</a></div></div><div class="copyright"><span>© 2026 AAKRUTI KURNOOL</span><span>MADE WITH A SENSE OF STYLE</span></div></div></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.textContent=open?'×':'☰';menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation')});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.textContent='☰';menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation')}));
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.textContent='☰';menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation');menu.focus()}});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
